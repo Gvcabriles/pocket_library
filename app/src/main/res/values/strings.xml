@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Pocket Library</string>
+    <string name="book_cover">Book cover image</string>
+    <string name="search_hint">Search books by title or author</string>
+    <string name="search_button">Search</string>
+    <string name="library_hint">Search in My Library</string>
+</resources>
